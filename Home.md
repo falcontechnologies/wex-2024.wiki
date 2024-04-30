@@ -4,7 +4,7 @@
 
 This is a simple project to accomplish a task that has general applicability for many software projects. It will be used to provide some experience with general software development processes in a team. It is intended to be a simplified process, highlighting some of the common elements of a process currently in practice.
 
-Many applications have a need to access an API or other external data source to capture information that is further used for some business purpose. Examples include currency exchange rates, mortgage rates, professional license status, census data and many geospatial uses. To simplify the context and avoid a lengthy explanation of domain specific terms, an open LEGO(:tm:) database is used as the sample data since many students will have had experience with the system and related concepts.
+Many applications have a need to access an API or other external data source to capture information that is further used for some business purpose. Examples include currency exchange rates, mortgage rates, professional license status, census data and many geospatial uses. To simplify the context and avoid a lengthy explanation of domain specific terms, an open LEGO :tm: database is used as the sample data since many students will have had experience with the system and related concepts.
 
 ## Purpose
 
