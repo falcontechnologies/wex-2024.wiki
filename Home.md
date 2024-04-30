@@ -26,7 +26,7 @@ This project should
 Several decisions are required to be made during the initial phase
 * which major components are required to build this system?
 * which of these components must be built?
-* how is the data accesses?
+* how is the data accessed?
 * what things do we know about the data? This should include frequency of updates, quantity of change, size of data by entity and other attributes.
 * what is the most applicable way to load incremental changes?
 * what computer language(s) will we use and why.
