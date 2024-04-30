@@ -34,4 +34,19 @@ Several decisions are required to be made during the initial phase
 * give the need for administration, what logging information is needed from the application(s)?
 * what other decisions were unknown at the start?
 
+### Related
+
+While considering decisions made, you should also think about the following things
+* why do you think this system is being built?
+* how does the data impact the design?
+* how can you identify risks that would impact the design, building or operation of this system?
+* how can you see a user of this system interacting with it?
+* as a technical person, what suggestions can you offer to the product team to improve this system. This might include things like speed to market, risk mitigation, issues related to data quality, quantity or frequency, operational success, value (think like a user)
+
 ## Development process
+
+The development process will follow the general model of Kanban. The requirements will be reviewed, issues will be created and linked (this issue is dependant on that issue) and work will take an issue through to the completed state. As work progresses, new or modified requirements will be discovered and new issues will be created.
+
+Each issue should be described in enough detail to provide a rough estimate of the effort needed to complete the issue. This is a difficult thing to do when issues are vague, so one issue might result in 3, 10, 100 issues being created to better describe the problem the initial issue described.
+
+Developers should try to avoid having more than two or three issues at most in progress at any time. Generally, more important issues will be worked on first and lower priority issues will be worked on as time permits.
